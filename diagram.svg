@@ -1,0 +1,91 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 204" width="844" height="204" id="m02fbee__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m02fbee__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m02fbee__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m02fbee__root .rect-pill,#m02fbee__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m02fbee__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m02fbee__root .arrow-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m02fbee__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m02fbee__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m02fbee__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m02fbee__node__n0" data-role="step">
+      <rect x="17" y="37" width="55.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="44.75" y="47" class="m-label t-label label-text" text-anchor="middle">CPU</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n1" data-role="step">
+      <rect x="120.2" y="37" width="129.6" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="185" y="47" class="m-label t-label label-text" text-anchor="middle">1 Shared Bus</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n2" data-role="step">
+      <rect x="297.5" y="37" width="319" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="457" y="47" class="m-label t-label label-text" text-anchor="middle">Single Memory: Instructions + Data</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n3" data-role="step">
+      <rect x="17" y="103" width="183" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="108.5" y="113" class="m-label t-label label-text" text-anchor="middle">Instruction Memory</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n4" data-role="step">
+      <rect x="245.25" y="103" width="75" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="282.75" y="113" class="m-label t-label label-text" text-anchor="middle">Bus 1</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n5" data-role="step">
+      <rect x="365.5" y="103" width="55.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="393.25" y="113" class="m-label t-label label-text" text-anchor="middle">CPU</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n6" data-role="step">
+      <rect x="466.25" y="103" width="75" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="503.75" y="113" class="m-label t-label label-text" text-anchor="middle">Bus 2</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n7" data-role="step">
+      <rect x="586.5" y="103" width="123.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="648.25" y="113" class="m-label t-label label-text" text-anchor="middle">Data Memory</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n8" data-role="step">
+      <rect x="17" y="169" width="412.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="223.25" y="179" class="m-label t-label label-text" text-anchor="middle">CPU: (L1-Instruction Cache) | (L1-Data Cache)</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n9" data-role="step">
+      <rect x="476.5" y="169" width="114" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="533.5" y="179" class="m-label t-label label-text" text-anchor="middle">Shared Bus</text>
+    </g>
+    <g class="m-node shape inner" id="m02fbee__node__n10" data-role="step">
+      <rect x="637.5" y="169" width="191.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="733.25" y="179" class="m-label t-label label-text" text-anchor="middle">Unified Main Memory</text>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n1__n0__0" data-role="connector">
+      <line x1="120.2" y1="47" x2="73.85" y2="47" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n1__n2__0" data-role="connector">
+      <line x1="249.8" y1="47" x2="296.15" y2="47" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n4__n3__0" data-role="connector">
+      <line x1="245.25" y1="113" x2="201.35" y2="113" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n4__n5__0" data-role="connector">
+      <line x1="320.25" y1="113" x2="364.15" y2="113" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n6__n5__0" data-role="connector">
+      <line x1="466.25" y1="113" x2="422.35" y2="113" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n6__n7__0" data-role="connector">
+      <line x1="541.25" y1="113" x2="585.15" y2="113" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n9__n8__0" data-role="connector">
+      <line x1="476.5" y1="179" x2="430.85" y2="179" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m02fbee__edge__n9__n10__0" data-role="connector">
+      <line x1="590.5" y1="179" x2="636.15" y2="179" class="m-path arrow-line" marker-end="url(#m02fbee__mk-arrow)"/>
+    </g>
+    <g class="m-node m-note" id="m02fbee__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">UNIFIED (VON NEUMANN)</text>
+    </g>
+    <g class="m-node m-note" id="m02fbee__note__a1" data-role="annotation">
+      <text x="15" y="91" class="m-label t-label annotation-text" text-anchor="start">BASIC HARVARD</text>
+    </g>
+    <g class="m-node m-note" id="m02fbee__note__a2" data-role="annotation">
+      <text x="15" y="157" class="m-label t-label annotation-text" text-anchor="start">MODIFIED HARVARD (Modern CPUs)</text>
+    </g>
+  </g>
+</svg>
