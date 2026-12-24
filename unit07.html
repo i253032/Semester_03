@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unit 7: Instruction execution & ISA | COAL Final Exam Studio</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="top"><a class="brand" href="index.html">COAL • Final Exam Studio</a><nav><a href="index.html">Home</a><a href="mock-exam.html">Mock exam</a></nav></header><main class="wrap"><p class="crumb"><a href="index.html">Home</a> / Units / Unit 7 / Instruction execution & ISA</p><header class="unit-head"><div class="eyebrow">UNIT 07 · COMPUTER ARCHITECTURE</div><h1>Instruction execution & ISA</h1><p>ISA, instruction cycle, RTL, addressing formats, branch execution and encoding numericals.</p></header><section class="panel"><h2>1. ISA and instruction types</h2><p>The Instruction Set Architecture is the contract between software and processor hardware. It defines instructions, registers, data types, operand/addressing rules, exceptions and programmer-visible behavior. Common operation groups: data processing, data transfer, control transfer and I/O.</p><h3>Instruction cycle</h3><div class="diagram"><div class="flow"><div class="node">Fetch</div><span class="arrow">→</span><div class="node">Decode</div><span class="arrow">→</span><div class="node">Read operands</div><span class="arrow">→</span><div class="node">Execute</div><span class="arrow">→</span><div class="node">Writeback</div></div><div class="controls"><button class="btn" data-animate="cycle">Start step-by-step</button></div><div class="steps" id="cycle"><div class="step">Fetch: use PC to read instruction from memory into IR; update PC.</div><div class="step">Decode: identify opcode, operands and addressing mode.</div><div class="step">Read operands: obtain register/memory/immediate values.</div><div class="step">Execute: ALU or control operation runs.</div><div class="step">Writeback: store result and update flags if instruction requires it.</div></div></div><p>RTL describes transfers such as <code>R1 ← R2</code> (copy R2 into R1) or <code>PC ← target</code> (branch).</p></section>
+<section class="panel"><h2>2. Addressing styles and instruction formats</h2><p>Zero-address instructions use an implicit stack; one-address often uses an accumulator; two-address instructions commonly overwrite one operand; three-address instructions name destination and two sources.</p><p>For X=(A+B)×(C+D):</p><pre>; Three-address style (illustrative)
+ADD R1, A, B
+ADD R2, C, D
+MUL X, R1, R2
+
+; Two-address style (illustrative)
+MOV R1, A
+ADD R1, B
+MOV R2, C
+ADD R2, D
+MUL R1, R2
+MOV X, R1
+
+; Stack / zero-address idea
+PUSH A
+PUSH B
+ADD
+PUSH C
+PUSH D
+ADD
+MUL
+POP X</pre><p>These are abstract formats, not literal encodings for a specific CPU. x86 uses variable-length encodings with prefixes, opcode, optional ModR/M and SIB, displacement and immediate fields.</p></section>
+<section class="panel"><h2>3. Numerical: instruction bit allocation</h2><p>If a fixed-width instruction has 16 bits and uses 5 bits for opcode, 3 bits for destination register and 3 bits for source register, remaining bits = 16−5−3−3 = 5 bits for immediate/address field.</p><p>Number of possible codes with k bits = 2ᵏ. Thus 5 opcode bits allow 32 distinct opcode patterns; 3 register bits select 8 registers.</p><h3>Worked 16-bit hypothetical decode</h3><p>Suppose fields are [opcode 4][dest 3][source 3][unused 6]. Binary instruction <code>1010 011 100 000000</code>: opcode=1010₂=Ah; dest=011₂=3; source=100₂=4; final six bits=0.</p><p>Always use the field boundaries stated by the question. Do not assume a real x86 instruction uses this made-up fixed format.</p></section>
+<section class="panel"><h2>4. Branches and PC</h2><p>For a conditional branch, the CPU evaluates flags. If condition is true, PC becomes branch target; otherwise it continues to the next sequential instruction. An unconditional branch always changes PC.</p><p><b>Common mistakes:</b> forgetting PC normally advances during fetch; mixing instruction length with address; assuming every instruction has same length; confusing source/destination fields; using unsigned condition when operands are signed.</p></section>
+<section class="panel"><h2>5. Practice</h2><div class="q"><p><b>Practice:</b> How many distinct opcodes fit in a 6-bit opcode field?</p><details><summary>Show solution</summary>2⁶ = 64 distinct patterns.</details></div><div class="q"><p><b>Practice:</b> A 24-bit instruction allocates 6 opcode bits, 4 destination bits and 4 source bits. How many bits remain?</p><details><summary>Show solution</summary>24−6−4−4 = 10 bits.</details></div><div class="q"><p><b>Practice:</b> What does IR hold?</p><details><summary>Show solution</summary>The currently fetched instruction being decoded/executed.</details></div><div class="q"><p><b>Practice:</b> If a conditional branch condition is false, what happens to PC?</p><details><summary>Show solution</summary>Execution continues at the next sequential instruction address (after normal fetch/PC update).</details></div></section><nav class="pager"><a href="unit06.html">← Previous unit</a><a href="unit08.html">Next unit →</a></nav><p class="footer"><a href="index.html">Home</a> · Offline COAL revision · Fall 2026</p></main><script src="assets/app.js"></script></body></html>
