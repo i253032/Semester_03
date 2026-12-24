@@ -1,0 +1,30 @@
+Dear Students,
+The Final Examination will be divided into two sections. The exam pattern and topics are given below.
+
+Section A – MCQs
+This section will cover the complete course content from Sessional 1, Sessional 2, and Final Term.
+
+Section B – Subjective Questions
+Questions will be based on Sessional 2 plus after Sessional 2 content. The topics include:
+Loops
+Recursion
+Stack ( all concepts)
+Computer Architecture (Complete Slides)
+Conditional Statements
+Jumps
+Flags
+Code Statement Dry Runs
+Data Architecture Diagrams
+Cache
+Memory Hierarchy
+Questions may involve:
+Performing dry runs of given code and tracing register, memory, and flag values.
+Completing incomplete code.
+Identifying and correcting errors in code.
+Analyzing code and understanding its execution.
+Solving numerical problems related to architecture, memory, and cache.
+Drawing and completing architecture diagrams.
+Answering conceptual and scenario-based questions.
+Please prepare all the topics thoroughly. Focus on understanding the concepts and practising code-based questions and numericals rather than relying only on theoretical preparation.
+
+Best of luck with your preparation!

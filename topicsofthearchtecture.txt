@@ -1,0 +1,120 @@
+Welcome to **COAL (Computer Organization & Assembly Language / Computer Architecture) Exam Prep**. As your professor, my goal is to make sure you don't just memorize definitions—you will understand the hardware mechanics, crush the tricky MCQs, and solve every numerical with zero mistakes.
+
+Here is the complete syllabus extracted from your **160-slide lecture deck**, organized by module. I have marked every subtopic where you should expect **numericals** in your exam.
+
+---
+
+## 1. Computer Architecture Foundations *(Slides 1–14)*
+
+* Computer System Architecture Map (CPU, Main Memory, I/O Controller, System Interconnection)
+* Computer Architecture vs. Computer Organization
+* The Complete Computer: CPU, Memory, and I/O
+* Stored-Program Concept
+* Von Neumann Architecture & the Von Neumann Bottleneck
+* Harvard Architecture & Modified Harvard Architecture (and comparison with Von Neumann)
+* Sequential Instruction Model vs. Parallel Execution (Pipelining, Superscalar, Multicore)
+* How a Program Interacts with the System & Master Architecture Map
+
+
+
+## 2. CPU Internal Organization *(Slides 15–30)*
+
+* CPU Datapath and Control Unit (cooperating roles)
+* Arithmetic and Logic Unit (ALU)
+* Registers as Internal Processor Storage (General-Purpose vs. Control Registers)
+* Program Counter (PC / IP / EIP), Instruction Register (IR), and Status/Flags
+* Flags as ALU Results (`CF`, `ZF`, `SF`, `OF`)
+* Control Unit (Hardwired vs. Microprogrammed Control) & Commanding the Datapath
+* Internal Processor Data Movement (Internal Buses & Multiplexers)
+* Classic IAS CPU Historical Model (`AC`, `MQ`, `PC`, `IR`, `IBR`, `MAR`, `MBR`)
+* **Clock Rate, Cycle Time, and Operations** *(Numerical)*
+* CPU Hardware Trace & Register State Before/After (Hexadecimal Addition)
+
+
+
+## 3. Instruction Execution and ISA *(Slides 31–54)*
+
+* Assembly Mnemonics & Instruction Set Architecture (Programmer-Visible Contract)
+* **Instruction Encodings:** Opcode, Source, Destination & Bit-Field Widths *(Numerical)*
+* **Decoding a Fixed-Width 16-bit Hypothetical Instruction** *(Numerical)*
+* Kinds of Machine Operations (Data Processing, Data Transfer, Control Transfer, I/O)
+* Register-Transfer Notation (RTL)
+* Fundamental Instruction Cycle (Fetch, Decode, Operand Read, Execute, Writeback)
+* Instruction Fetch (`PC`, Memory, `IR`) & Complete 4-Digit Hypothetical Program Trace
+* Conditional & Unconditional Branches (Testing `ZF` & Updating `PC`)
+* Machine Models: Accumulator, General-Register, and Stack Architectures
+* Instruction Formats: Zero-, One-, Two-, and Three-Address Formats
+* Evaluating Expressions Across Instruction Styles (e.g., $X = (A+B) \times (C+D)$)
+* **Instruction Length & Bit Allocation** *(Numerical)*
+* Real Instruction Format: Variable-Length x86 Encoding (Prefix, Opcode, ModR/M, SIB, Disp., Imm.)
+
+
+
+## 4. Floating-Point Representation — IEEE 754 *(Slides 55–78)*
+
+* Role of Floating Point in Computer Arithmetic
+* **Binary Fractions & Positional Weights** *(Numerical)*
+* **Normalization & Decimal/Binary Scientific Notation** *(Numerical)*
+* IEEE 754 Field Layout: Sign, Biased Exponent, and Fraction/Significand (Implied Leading `1`)
+* Single-Precision (`binary32`, bias 127) & Double-Precision (`binary64`, bias 1023)
+* **Encoding Decimal to IEEE 754 `binary32`** (Worked examples: `-3.75`, `40.15625`, `+4.5`) *(Numerical)*
+* **Decoding IEEE 754 Bit Patterns / Hexadecimal to Decimal** *(Numerical)*
+* Finite Precision Limitations: Why `0.1` Cannot Be Exact in Binary (Rounding Error)
+* Special Encodings: Signed Zero, Subnormals, Signed Infinity, and `NaN`
+* Range & Precision Limits of `binary32`
+
+
+
+## 5. System Interconnection and Buses *(Slides 79–92)*
+
+* System Bus Model: Address, Data, and Control Buses
+* **Address Bus Width & Addressable Space** *(Numerical)*
+* Data and Control Signals (Read vs. Write Roles)
+* Memory Read & Write Transactions (Step-by-Step)
+* Bus Timing, Wait States, and Handshaking (Synchronous Timeline)
+* **Bus Width, Transfer Rate, and Peak Bandwidth** *(Numerical)*
+* Complete CPU-to-Memory Round Trip
+
+
+
+## 6. Main Memory Organization *(Slides 93–119)*
+
+* **Byte Addressing and Address Space** *(Numerical)*
+* **Address Bits vs. Storage Capacity** *(Numerical)*
+* **Endianness:** Little-Endian (x86) vs. Big-Endian Byte Ordering *(Numerical)*
+* Memory Technologies: RAM, SRAM, DRAM, ROM, EPROM, EEPROM, and Flash
+* Boot Process and Firmware Storage
+* **Memory-Chip Specifications** (e.g., `128 × 8` RAM, `512 × 8` ROM) & Control Truth Table *(Numerical)*
+* **Building RAM & ROM from Chips & Contiguous Memory Mapping** *(Numerical)*
+* **Decoder Logic, Chip Selection, and Bit-Level Address Tracing** *(Numerical)*
+* **Memory Expansion** (e.g., `4096 B` using `512 × 8` RAM chips) *(Numerical)*
+* **Word Depth vs. Data Width** (e.g., `16K × 32`, `8K × 16`, `64K × 32`, `4M × 8`) *(Numerical)*
+* Memory Access Methods: Sequential, Direct, Random, and Associative
+* Memory Access Time, Latency, Bandwidth, and Throughput
+
+
+
+## 7. Memory Hierarchy and Cache *(Slides 120–135)*
+
+* Modern Memory Hierarchy (Registers → L1 → L2/L3 → DRAM → SSD/HDD)
+* Locality of Reference: Temporal vs. Spatial Locality
+* Cache Basics: Blocks/Lines, Tags, Cache Hits, and Cache Misses
+* **Cache Access Sequence Tracing** (Aligned Line Fetches) *(Numerical)*
+* **Hit Ratio and Miss Ratio** *(Numerical)*
+* **Average Memory Access Time (AMAT) & Mean Access Time** *(Numerical)*
+* Multiple Cache Levels (L1, L2, L3)
+
+
+
+## 8. Input/Output Architecture and Hardware *(Slides 136–159)*
+
+* Peripherals & I/O Controllers (Data, Status, Command/Control Registers)
+* Memory-Mapped I/O vs. Port-Mapped (Isolated) I/O
+* Polling vs. Interrupt-Driven I/O (Step-by-Step Comparison)
+* Programmed I/O vs. Direct Memory Access (DMA)
+* Interrupts, Synchronous Exceptions, and Software Services/Syscalls
+* Interrupt Handling Cycle, ISRs, and Context Saving/Restoring (`PC`, `FLAGS`, Registers)
+* Multiple Interrupts: Priorities, Masking, Sequential vs. Nested Interrupts
+* Case Study: Win32 MASM PC Program → USB-Serial Bridge → Arduino Microcontroller
+* Command Protocol, End-to-End Hardware Trace & Troubleshooting Communication Failures
+* Complete System Recap *(References on Slide 160)*
